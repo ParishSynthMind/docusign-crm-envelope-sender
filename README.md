@@ -21,6 +21,11 @@ Every step goes into a hash-chained audit log. Nothing goes out without a person
 
 *The real signed PDF from the live run (19 Nov 2026), made-up client, demo account watermark. The reference `ZOHO-…` is the Zoho deal id; the envelope id is stamped top left.*
 
+
+## Watch it work
+
+[Watch the demo (MP4, opens in GitHub's player)](docs/media/docusign-envelope-sender-demo.mp4) ([captions](docs/media/docusign-envelope-sender-demo.srt)): a CRM deal reaches the contract stage, a person approves it, DocuSign sends it and the signed copy returns to the deal. Demo data only. How much time would this save you in your business? We can build this for your business.
+
 ## How it works
 
 ```mermaid

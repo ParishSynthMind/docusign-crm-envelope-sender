@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:02,950
+I rebuilt the 'send the contract' step with AI: a CRM deal moved stage,
+6 minutes 58 seconds later the signed contract was back on the deal.
+
+2
+00:00:03,000 --> 00:00:10,423
+Live run 1: every webhook signature is checked, a forged copy gets 401.
+A person approves, then the envelope goes out.
+
+3
+00:00:10,500 --> 00:00:12,950
+Envelope 1 was voided: the signature box landed on the name line.
+Fixed, tested, sent again.
+
+4
+00:00:13,000 --> 00:00:18,605
+Live run 2: a person approves,
+the envelope goes out 5 seconds later.
+
+5
+00:00:18,700 --> 00:00:22,500
+Signed in a real DocuSign signing session.
+Every status written back to the Zoho deal.
+
+6
+00:00:22,581 --> 00:00:24,919
+The real signed PDF and its certificate, stored with a hash.
+Demo account, made-up client.
+
+7
+00:00:25,050 --> 00:00:28,950
+Signed live in the browser:
+the embedded signing session, 19 Nov 2026.
+
+8
+00:00:29,000 --> 00:00:31,862
+239 automated tests, all passing in CI.
+The 35-row audit log checks out.
+
+9
+00:00:31,917 --> 00:00:34,945
+1 envelope voided, 1 signed.
+The Zoho deal now says completed.
+
+10
+00:00:35,050 --> 00:00:40,950
+Proven live: approval, signing, checked webhooks, signed PDF stored, Zoho updated.
+Not yet: production DocuSign, HubSpot and GoHighLevel live, a client.
+
+11
+00:00:41,000 --> 00:00:43,143
+Deal stage to signed contract: 6 minutes 58 seconds, live.
+
+12
+00:00:43,196 --> 00:00:45,125
+Code, the live run log and the signed demo contract are on GitHub.
+DocuSign developer demo account. Not production, not a client.
+
+13
+00:00:45,179 --> 00:00:47,000
+Synthetic AI Automation.
+New build every Tuesday and Thursday.
