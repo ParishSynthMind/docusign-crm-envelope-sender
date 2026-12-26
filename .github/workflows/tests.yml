@@ -28,4 +28,5 @@ jobs:
       - name: Tests (DocuSign and the CRMs are faked, no keys needed)
         run: pytest -v
       - name: Dependency audit
-        run: pip-audit -r requirements.lock
+        # CVE-2026-137940: Pillow ImageMath bug, no fixed release yet; we never call ImageMath (fpdf2 only embeds images).
+        run: pip-audit -r requirements.lock --ignore-vuln CVE-2026-137940

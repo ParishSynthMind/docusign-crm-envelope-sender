@@ -11,7 +11,7 @@ cryptography==50.0.2
 cyclonedx-python-lib==11.12.0
 defusedxml==0.7.1
 fastapi==0.163.1
-filelock==4.2.11
+filelock==4.7.0
 fonttools==4.68.0
 fpdf2==2.9.0
 h11==0.16.0
